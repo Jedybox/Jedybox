@@ -112,7 +112,7 @@
         <div>
             <h3 class="leading-normal font-mono font-normal text-sm text-[#64695F]">01 / SELECTED WORK</h3>
             <h1 class="leading-[1.2] font-sans font-medium text-3xl md:text-4xl my-5">Built to solve. Designed to last.</h1>
-            <h4 class="text-[#64695F] text-sm font-mono">SAMPLE PROJECTS · MAKE THESE YOURS</h4>
+            <h4 class="text-[#64695F] text-sm font-mono">SAMPLE PROJECTS</h4>
         </div>
         <div class="flex flex-col lg:flex-row lg:gap-20">
             <Work
